@@ -16,8 +16,6 @@ Get details of a Video from an ID.
 
 Create Video Post (or Math Instructions)
 
-Add an Image to a User profile based on the video ID.
-
 Edit a Video
 
 Delete a Video
@@ -34,11 +32,5 @@ Add an Image to a Review based on the Review's ID
 
 Edit a Review
 
-Delete a Review
 
-# IMAGES
-
-Delete a Business Image
-
-Delete a Review Image
 
