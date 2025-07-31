@@ -20,17 +20,19 @@ Edit a Video
 
 Delete a Video
 
-# REVIEWS
+# Exit Ticket
 
-Get all Reviews of the Current User
+Get all Exit Tickets of the Current User
 
-Get all Reviews by a Video's ID
+Get all Exit Tickets by a Video's ID
 
-Create a Review for a video based on the video's ID
+Create an Exit Ticket for a video based on the video's ID
 
-Add an Image to a Review based on the Review's ID
+Add an Exit Ticket based on the Exit Ticket's ID
 
-Edit a Review
+Edit an Exit Ticket
+
+Delete an Exit Ticket
 
 
 
