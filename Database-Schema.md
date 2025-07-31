@@ -2,6 +2,6 @@
 
 # Videos
 
-# Feedback
+# Exit Tickets
 
-# Images
+# Filters
