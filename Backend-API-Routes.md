@@ -6,7 +6,7 @@ Log in User
 
 Sign up User
 
-# Videoes
+# Videos
 
 Get all Videos
 
