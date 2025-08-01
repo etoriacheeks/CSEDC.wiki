@@ -3,36 +3,38 @@
 Get User
 
 Log in User
+# API Routes
 
-Sign up User
+## User Auth
 
-# Videos
+| Method | Route             | Description                      |
+|--------|-------------------|----------------------------------|
+| GET    | `/api/users/:id`  | Get current user info by ID      |
+| POST   | `/api/auth/login` | Log in user                      |
+| POST   | `/api/auth/signup`| Sign up new user                 |
 
-Get all Videos
+---
 
-Get all Videos owned by the Current User.
+## Videos
 
-Get details of a Video from an ID.
+| Method | Route                      | Description                                      |
+|--------|----------------------------|--------------------------------------------------|
+| GET    | `/api/videos`              | Get all videos                                   |
+| GET    | `/api/videos/user/:userId` | Get all videos owned by current user             |
+| GET    | `/api/videos/:id`          | Get details of a video by ID                     |
+| POST   | `/api/videos`              | Create new video post (or math instructions)     |
+| PUT    | `/api/videos/:id`          | Edit a video by ID                               |
+| DELETE | `/api/videos/:id`          | Delete a video by ID                             |
 
-Create Video Post (or Math Instructions)
+---
 
-Edit a Video
+## Exit Tickets
 
-Delete a Video
-
-# Exit Ticket
-
-Get all Exit Tickets of the Current User
-
-Get all Exit Tickets by a Video's ID
-
-Create an Exit Ticket for a video based on the video's ID
-
-Add an Exit Ticket based on the Exit Ticket's ID
-
-Edit an Exit Ticket
-
-Delete an Exit Ticket
-
-
-
+| Method | Route                                | Description                                     |
+|--------|--------------------------------------|-------------------------------------------------|
+| GET    | `/api/exit-tickets/user/:userId`     | Get all exit tickets of the current user        |
+| GET    | `/api/exit-tickets/video/:videoId`   | Get all exit tickets by a video's ID            |
+| POST   | `/api/exit-tickets/video/:videoId`   | Create an exit ticket for a video by video ID   |
+| POST   | `/api/exit-tickets/:id`              | Add an exit ticket by exit ticket's ID          |
+| PUT    | `/api/exit-tickets/:id`              | Edit an exit ticket by ID                       |
+| DELETE | `/api/exit-tickets/:id`              | Delete an exit ticket by ID                     |
