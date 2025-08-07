@@ -7,6 +7,12 @@
 - Edit or delete own videos
 - Add videos to playlists
 
+## Feedback (Exit Ticket)
+- Submit feedback or exit tickets for a video
+- View feedback submitted by other users for a video
+- Edit or delete own feedback
+- See summary or statistics of feedback responses
+
 ## Filter
 - Search for videos by title, uploader, or tags
 - Filter videos by category, date, popularity, or other criteria
@@ -21,16 +27,5 @@
 - Edit playlist details (name, description)
 - View playlists created by self and others
 
-## Feedback (Exit Ticket)
-- Submit feedback or exit tickets for a video
-- View feedback submitted by other users for a video
-- Edit or delete own feedback
-- See summary or statistics of feedback responses
-
-## WTForm
-- User authentication (login, signup) forms
-- Video upload and edit forms
-- Playlist creation and edit forms
-- Feedback submission forms
-- Form validation and error handling
-- Retain form data on validation errors for easy correction
+## AWS
+- 
